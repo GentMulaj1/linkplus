@@ -1,0 +1,14 @@
+.Footer {
+    background-color: rgba(0,0,0, 0.1);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: max(30px, 1.5vw) 0;
+    border-top: 1px rgba(0,0,0, 0.3);
+    margin-top: max(30px, 1.5vw);
+
+    p {
+        font-family: "s-regular";
+        font-size: max(16px, 0.8vw);
+    }
+}
